@@ -6,15 +6,15 @@
       "0.1.15": {
         "en": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
         "de": "Reduzierte Logflut bei Verbindungsfehlern durch exponentielle Polling-Pausen und verbesserte Fehlerdetails.",
-        "ru": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
-        "pt": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
-        "nl": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
-        "fr": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
-        "it": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
-        "es": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
-        "pl": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
-        "uk": "Reduced log flooding during connection failures with exponential polling backoff and improved error details.",
-        "zh-cn": "Reduced log flooding during connection failures with exponential polling backoff and improved error details."
+        "ru": "Уменьшен объём журналов при сбоях соединения за счёт экспоненциального увеличения интервала опроса. Улучшены сведения об ошибках.",
+        "pt": "Reduzido o volume de registos em falhas de ligação, com aumento exponencial do intervalo entre consultas e melhores detalhes dos erros.",
+        "nl": "Minder logmeldingen bij verbindingsfouten door exponentieel langere peilintervallen en duidelijkere foutdetails.",
+        "fr": "Réduction du volume des journaux en cas d’échec de connexion grâce à un délai exponentiel entre les interrogations et à des erreurs plus détaillées.",
+        "it": "Ridotto il volume dei log in caso di errori di connessione grazie a intervalli di polling esponenziali e a dettagli più chiari sugli errori.",
+        "es": "Se redujo el volumen de registros en fallos de conexión mediante intervalos de consulta exponenciales y mensajes de error más detallados.",
+        "pl": "Ograniczono liczbę wpisów w dzienniku podczas błędów połączenia dzięki wykładniczemu wydłużaniu interwału odpytywania i dokładniejszym opisom błędów.",
+        "uk": "Зменшено кількість записів у журналі під час збоїв з’єднання завдяки експоненційному збільшенню інтервалу опитування та докладнішим відомостям про помилки.",
+        "zh-cn": "连接失败时按指数增加轮询间隔，以减少日志刷屏，并提供更详细的错误信息。"
       },
       "0.1.14": {
         "en": "Improved repository compliance with npm provenance release workflow, compact mode metadata and checker-compatible integration logs.",
