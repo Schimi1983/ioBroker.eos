@@ -394,6 +394,8 @@ Older entries are stored in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 ## License
 
+See the [MIT license](LICENSE).
+
 MIT
 
 Copyright (c) 2026 TheBam1990
